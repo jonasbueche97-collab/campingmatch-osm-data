@@ -1,18 +1,18 @@
 {
   "mode": "real-geofabrik-pbf-extraction",
   "regionId": "argeles",
-  "at": "2026-11-25T16:09:57.381755+00:00",
+  "at": "2026-12-05T14:44:02.760034+00:00",
   "sources": [
     {
       "url": "https://download.geofabrik.de/europe/france/languedoc-roussillon-latest.osm.pbf",
-      "bytes": 271293626,
-      "sha256": "49ccc06b4388d283e6c69606ff09a8bb1ed71e75ba113ca85720422c4f81a7b4",
-      "lastModified": "Wed, 25 Nov 2026 00:22:35 GMT"
+      "bytes": 271715580,
+      "sha256": "cdf84d333311656a4c3677360baec73ca69d0ab1bb64546f44c6355d5fb1397e",
+      "lastModified": "Sat, 05 Dec 2026 00:46:06 GMT"
     }
   ],
   "records": 59,
-  "bytes": 51732,
-  "sha256": "2afd484e6d60df6bac6e400a46d8380b7733197a68147b3795d9ea93d29a55e4",
+  "bytes": 52144,
+  "sha256": "a3ea6758ce7d90fcf76e7d13b261c29deed860b7b9234080bc363a96e73d2872",
   "attribution": "\u00a9 OpenStreetMap contributors",
   "license": "https://opendatacommons.org/licenses/odbl/1-0/",
   "bounds": [
@@ -22,6 +22,6 @@
     3.1
   ],
   "geometry": "camp polygon bbox center; facilities strictly within exactly one camp polygon, excluding holes. No proof of quality, current operation or public access.",
-  "facilities": 97,
+  "facilities": 98,
   "liveImportPerformed": false
 }
