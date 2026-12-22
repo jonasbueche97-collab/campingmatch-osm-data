@@ -1,24 +1,24 @@
 {
   "mode": "real-geofabrik-pbf-extraction",
   "regionId": "garda",
-  "at": "2026-12-19T11:11:21.466069+00:00",
+  "at": "2026-12-22T13:05:25.513980+00:00",
   "sources": [
     {
       "url": "https://download.geofabrik.de/europe/italy/nord-est-latest.osm.pbf",
-      "bytes": 629306158,
-      "sha256": "8fba0715d9ec351d018a7525fdf09a659c6ab2126ddec8852c50534bf435f81c",
-      "lastModified": "Sat, 19 Dec 2026 00:38:12 GMT"
+      "bytes": 629428502,
+      "sha256": "b601f88ab948aaef700a56199fe379a9bf137fc03954ca001395edb3be796ca0",
+      "lastModified": "Tue, 22 Dec 2026 01:11:40 GMT"
     },
     {
       "url": "https://download.geofabrik.de/europe/italy/nord-ovest-latest.osm.pbf",
-      "bytes": 598036402,
-      "sha256": "97972021e7667486ecb8654f58a62e8cfe576ed43cccfb5d2d680a8a4f5c8572",
-      "lastModified": "Sat, 19 Dec 2026 00:38:52 GMT"
+      "bytes": 598195555,
+      "sha256": "f8dabab76d644fa7a4654293bc1fce81d33df51d583b11507015320a44a6f533",
+      "lastModified": "Tue, 22 Dec 2026 00:35:28 GMT"
     }
   ],
   "records": 157,
-  "bytes": 238814,
-  "sha256": "184a0873c479d99b0dfe6b906b64bd13dc81407fe900872c58e695f682b2e94b",
+  "bytes": 238823,
+  "sha256": "6044aa52934c656046899bc13319cddfded7ee4ca4fdfd54091b510def065f8a",
   "attribution": "\u00a9 OpenStreetMap contributors",
   "license": "https://opendatacommons.org/licenses/odbl/1-0/",
   "bounds": [
