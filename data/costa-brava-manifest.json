@@ -1,13 +1,13 @@
 {
   "mode": "real-geofabrik-pbf-extraction",
   "regionId": "costa-brava",
-  "at": "2026-12-22T13:11:49.406967+00:00",
+  "at": "2026-12-23T12:46:47.850786+00:00",
   "sources": [
     {
       "url": "https://download.geofabrik.de/europe/spain/cataluna-latest.osm.pbf",
-      "bytes": 275824413,
-      "sha256": "1485825d68d40979bd28bc7ae9134a693a884ec6af1ac28636028ba6c452f61a",
-      "lastModified": "Tue, 22 Dec 2026 00:32:55 GMT"
+      "bytes": 275856844,
+      "sha256": "9cc6479dd6b6bd7458ab9fd65d5557c896f731b3c831da3fea1afec861e67d79",
+      "lastModified": "Wed, 23 Dec 2026 00:36:06 GMT"
     }
   ],
   "records": 77,
