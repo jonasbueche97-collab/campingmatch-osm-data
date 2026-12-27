@@ -1,19 +1,19 @@
 {
   "mode": "real-geofabrik-pbf-extraction",
   "regionId": "garda",
-  "at": "2026-12-25T12:31:53.188908+00:00",
+  "at": "2026-12-27T12:07:02.512270+00:00",
   "sources": [
     {
       "url": "https://download.geofabrik.de/europe/italy/nord-est-latest.osm.pbf",
-      "bytes": 629554255,
-      "sha256": "e59efe88f5afe6445faa04fdf78920aa7ed93641e2bfb1bcda4306c5b334b8e2",
-      "lastModified": "Fri, 25 Dec 2026 00:32:09 GMT"
+      "bytes": 629214248,
+      "sha256": "9370b5b85e8b1c224b9648193913ceec39b4bd06e9eb88bd0fa95101f9f655c4",
+      "lastModified": "Sun, 27 Dec 2026 00:21:36 GMT"
     },
     {
       "url": "https://download.geofabrik.de/europe/italy/nord-ovest-latest.osm.pbf",
-      "bytes": 598413818,
-      "sha256": "943030d79e8226ca5eaabc4516862b36c087ed99301e02e4fb69dffcd36adc63",
-      "lastModified": "Fri, 25 Dec 2026 00:32:23 GMT"
+      "bytes": 598523319,
+      "sha256": "f28a47c5fcff5e8f49bc24d152b05d4bdaf31e99961254f682aca03074914b97",
+      "lastModified": "Sun, 27 Dec 2026 00:21:59 GMT"
     }
   ],
   "records": 157,
