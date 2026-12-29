@@ -1,13 +1,13 @@
 {
   "mode": "real-geofabrik-pbf-extraction",
   "regionId": "argeles",
-  "at": "2026-12-28T14:48:21.443655+00:00",
+  "at": "2026-12-29T14:02:12.448388+00:00",
   "sources": [
     {
       "url": "https://download.geofabrik.de/europe/france/languedoc-roussillon-latest.osm.pbf",
-      "bytes": 272464450,
-      "sha256": "d8976143633713ba13cd3b3b9382a68b7575cd3f7588e60d99dcb1bcc04c525e",
-      "lastModified": "Mon, 28 Dec 2026 00:26:51 GMT"
+      "bytes": 272497812,
+      "sha256": "37fc5dac918d1af245d32182ac40d654518209b25a6a8447d045be39c696045a",
+      "lastModified": "Tue, 29 Dec 2026 01:08:25 GMT"
     }
   ],
   "records": 59,
